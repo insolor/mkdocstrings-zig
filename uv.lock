@@ -629,7 +629,7 @@ wheels = [
 
 [[package]]
 name = "git-changelog"
-version = "2.11.0"
+version = "2.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
@@ -638,9 +638,9 @@ dependencies = [
     { name = "semver" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a3/dd/64cfc980e35e658f769d7282172ac45cdeb75380a0fdecb188cb9ffd5cef/git_changelog-2.11.0.tar.gz", hash = "sha256:67595f2090c0f017faf5cb27feecfe6edb03f02b5f56d63101c2defc004475e6", size = 104544, upload-time = "2026-11-09T14:50:17.812Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/af/e1/c6cdc4556848c01bd71bcf0921e84264b5e0f7b1ec7d36d6cf2f71ad3f3e/git_changelog-2.12.0.tar.gz", hash = "sha256:260992739b342329b594fe8a6bd84fcb64630a567eccb5e17af2e4d7a18aa03b", size = 107705, upload-time = "2026-11-19T11:02:08.918Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/9c/4c105b6f311a16dbf72859db89be0f9ae05ac4df43e2716a3528eddf9a0a/git_changelog-2.11.0-py3-none-any.whl", hash = "sha256:8a42fd014d24604d1a5c4ce6b2dd88e21915c3bd4582c07754af3745d8859ecb", size = 45221, upload-time = "2026-11-09T14:49:01.54Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/ce/811e2d9e83348ce03a88e6041a3346f35f1f8c6239abc9f42c328a673b96/git_changelog-2.12.0-py3-none-any.whl", hash = "sha256:2596081b006b12002193a881be1b673dd27d7d1c9e37f56096ac7d392761b31e", size = 45877, upload-time = "2026-11-19T11:02:07.317Z" },
 ]
 
 [[package]]
