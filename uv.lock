@@ -2365,16 +2365,16 @@ wheels = [
 
 [[package]]
 name = "yore"
-version = "0.4.7"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cappa" },
     { name = "humanize" },
     { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d6/81/eff41e135c4dc57db6cb96badefa82b5ed6704982f8620b91c57e65666e1/yore-0.4.7.tar.gz", hash = "sha256:45279f8aabbe9b261220c8b8848ea045a4fa7def1376cab16712415bae9c8491", size = 43230, upload-time = "2026-01-13T14:09:28.713Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/5c/adc559b2856483f89805cb373a04968ab8e90abcc447fdfe55619cec89a7/yore-0.5.0.tar.gz", hash = "sha256:3dd470a3743e9b37c965b3d278da8c7e6fb96607a2984896294a4ab689fc5c99", size = 80869, upload-time = "2026-12-21T20:10:37.21Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c5/ce/867b1c034d48da93923a958f478e21feb5c6974a6275d04d9052f8a8bf84/yore-0.4.7-py3-none-any.whl", hash = "sha256:02f6f9ea7eb71754c7bc92216d4fa40574d81e725a174a3a1674a65286c68a1c", size = 17354, upload-time = "2026-01-13T14:09:27.586Z" },
+    { url = "https://files.pythonhosted.org/packages/aa/d0/d1dd22eced0bd929e3ed37742a9f6205bd722d05ca1d0284830ce04864f4/yore-0.5.0-py3-none-any.whl", hash = "sha256:1f623c98350f28835f4ef6446ce1f0fb857c227d9e5b2e63d7431c535df0e222", size = 36801, upload-time = "2026-12-21T20:10:36.18Z" },
 ]
 
 [[package]]
