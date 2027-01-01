@@ -582,14 +582,14 @@ wheels = [
 
 [[package]]
 name = "duty"
-version = "1.10.1"
+version = "1.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "failprint" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/50/67/fa79eea27ca6344a67f012632613e83be6ba5c6b6731e46b9e280bc65da2/duty-1.10.1.tar.gz", hash = "sha256:5d40bc4baf1d9375ba4f7456eceb510f35152aae2992ef54f7718d71dc6f7f4e", size = 146803, upload-time = "2026-10-06T08:51:47.687Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/12/fac233ecf19a235af1b577e17b3e694d6f4530a264fe1d4851f36c1bb21f/duty-1.11.0.tar.gz", hash = "sha256:848c30bb875490f49745c8ec0c222b48fa655141a1a5203da8189eb255590f34", size = 155707, upload-time = "2026-12-21T19:56:50.896Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/30/0edc73a333dc738842e99ed4d8604a49603169853cc01211e242848e3b27/duty-1.10.1-py3-none-any.whl", hash = "sha256:1d0c30fc9d9489f3b519aacd5062104ac9fe9f186574e7099941d5b4452e778f", size = 170827, upload-time = "2026-10-06T08:51:46.093Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/b2/23ec5a2fc4079a997d4a0409c324155e915c073ae45080ebda0cae2afbff/duty-1.11.0-py3-none-any.whl", hash = "sha256:d366b067da8cf13fb69886665018a0c72ab0099b81c1d5e3327597f986f20732", size = 174819, upload-time = "2026-12-21T19:56:48.587Z" },
 ]
 
 [[package]]
